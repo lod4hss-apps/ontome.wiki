@@ -9,9 +9,9 @@ AND lb.pk_label = (SELECT pk_label FROM che.label WHERE fk_class = cl.pk_class
 ORDER BY
 CASE 
     -- Ordre de priorité
-    -- Sinon la langue anglaise et label standard
+    -- Sinon la langue recherchée et label standard
     WHEN language_iso_code = 'en' AND is_standard_label_for_language THEN 0
-    -- Sinon la langue recherchée et label non standard (sauf la ligne vide à exclure, elle doit être en dernière position)
+    -- Sinon la langue recherchée et label non standard
     WHEN language_iso_code = 'en' THEN 1
     -- Sinon le premier label standard
     ELSE 2
@@ -36,9 +36,9 @@ AND lb.pk_label = (SELECT pk_label FROM che.label WHERE fk_property = py.pk_prop
 ORDER BY
 CASE 
     -- Ordre de priorité
-    -- Sinon la langue anglaise et label standard
+    -- Sinon la langue recherchée et label standard
     WHEN language_iso_code = 'en' AND is_standard_label_for_language THEN 0
-    -- Sinon la langue recherchée et label non standard (sauf la ligne vide à exclure, elle doit être en dernière position)
+    -- Sinon la langue recherchée et label non standard
     WHEN language_iso_code = 'en' THEN 1
     -- Sinon le premier label standard
     ELSE 2
