@@ -9,6 +9,7 @@ WHERE pk_class IN (SELECT DISTINCT fk_class FROM che.class_version WHERE fk_name
     193, --CRMsci version 1.7
     18 --CRMsci version 1.2.3
 ));```
+
 ```sql
 UPDATE che.property py SET identifier_in_uri = REPLACE(identifier_in_namespace || '_' || lb.label, ' ', '_')
 FROM che.label lb
@@ -33,4 +34,5 @@ AND pk_property IN (SELECT DISTINCT fk_property FROM che.property_version WHERE 
     193, --CRMsci version 1.7
     18 --CRMsci version 1.2.3
 ));```
+
 Cette requête met à jour les identifier_in_URI des classes et propriétés. Pour les propriétés la jointure est un peu plus complexe car dans le standard_label il y a les inverse_label, du coup il faut récupérer le libellé dans la table che.label tout en priorisant la langue anglaise et le libellé standard.
