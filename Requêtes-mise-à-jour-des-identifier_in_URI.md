@@ -9,14 +9,12 @@ AND lb.pk_label = (SELECT pk_label FROM che.label WHERE fk_class = cl.pk_class
 ORDER BY
 CASE 
     -- Ordre de priorité
-    -- D'abord la langue recherchée et label standard
-    WHEN language_iso_code = 'en' AND is_standard_label_for_language THEN 0
     -- Sinon la langue anglaise et label standard
-    WHEN language_iso_code = 'en' AND is_standard_label_for_language THEN 1
+    WHEN language_iso_code = 'en' AND is_standard_label_for_language THEN 0
     -- Sinon la langue recherchée et label non standard (sauf la ligne vide à exclure, elle doit être en dernière position)
-    WHEN language_iso_code = 'en' THEN 2
+    WHEN language_iso_code = 'en' THEN 1
     -- Sinon le premier label standard
-    ELSE 3
+    ELSE 2
 END
 LIMIT 1 OFFSET 0)
 AND pk_class IN (SELECT DISTINCT fk_class FROM che.class_version WHERE fk_namespace_for_version IN (
@@ -38,14 +36,12 @@ AND lb.pk_label = (SELECT pk_label FROM che.label WHERE fk_property = py.pk_prop
 ORDER BY
 CASE 
     -- Ordre de priorité
-    -- D'abord la langue recherchée et label standard
-    WHEN language_iso_code = 'en' AND is_standard_label_for_language THEN 0
     -- Sinon la langue anglaise et label standard
-    WHEN language_iso_code = 'en' AND is_standard_label_for_language THEN 1
+    WHEN language_iso_code = 'en' AND is_standard_label_for_language THEN 0
     -- Sinon la langue recherchée et label non standard (sauf la ligne vide à exclure, elle doit être en dernière position)
-    WHEN language_iso_code = 'en' THEN 2
+    WHEN language_iso_code = 'en' THEN 1
     -- Sinon le premier label standard
-    ELSE 3
+    ELSE 2
 END
 LIMIT 1 OFFSET 0)
 AND pk_property IN (SELECT DISTINCT fk_property FROM che.property_version WHERE fk_namespace_for_version IN (
