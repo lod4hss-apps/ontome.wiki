@@ -1,4 +1,5 @@
 Ces requêtes permettent l'update des classes et propriétés en concaténant l'identifier_in_namespace avec le label standard, liés par des underscores (y compris pour les espaces).
+Ces requêtes ont été faites le 07/04/2023.
 
 ```sql
 UPDATE che.class cl SET identifier_in_uri = REPLACE(identifier_in_namespace || '_' || lb.label, ' ', '_')
