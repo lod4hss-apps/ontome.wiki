@@ -16,7 +16,7 @@ https://redmine.larhra.fr/issues/909
 * Par défaut, l'administrateur d'un projet est son créateur.
 * Peut créer un espace de noms (#884).
 * Peut gérer les identifiants d'un espace de noms (#981).
-* Peut gérer les URI d'un espace de noms (#967 - #985 - #19).
+* Peut gérer les URI d'un espace de noms (#967 - #985 - [#19](../../issues/19)).
 * Peut créer un profil (#885).
 * Peut modifier le projet d'appartenance d'un profil root (#1016).
 * Peut associer un profil à l'API du projet (#936).
@@ -30,7 +30,7 @@ https://redmine.larhra.fr/issues/909
 * Peut voir les notes internes associées aux espaces de noms du projet (#1007).
 * Peut valider/dévalider les entités de l'espace de noms ongoing associé au projet (#911).
 * Peut autoriser la visibilité d'un espace de noms/profil ongoing (#975).
-* Peut sélectionner l'espace de noms ongoing caché du projet dans son tableau de bord #14.
+* Peut sélectionner l'espace de noms ongoing caché du projet dans son tableau de bord [#14](../../issues/14).
 * Peut changer le statut de l'espace de noms ongoing associé au projet (#904).
 * Droit d'écriture dans le ou les profils ongoing associés au projet.
 * Peut changer le statut du ou des profils ongoing associés au projet (#893).
@@ -50,7 +50,7 @@ https://redmine.larhra.fr/issues/909
 * Peut supprimer une relation (hiérarchie, autres relations) de l'espace de noms ongoing associé au projet (#918).
 * Peut voir les notes internes associées aux espaces de noms du projet (#1007).
 * Peut valider/dévalider les entités de l'espace de noms ongoing associé au projet (#911).
-* Peut sélectionner l'espace de noms ongoing caché associé au projet dans son tableau de bord (#14).
+* Peut sélectionner l'espace de noms ongoing caché associé au projet dans son tableau de bord [#14](../../issues/14).
 * Droit d'écriture dans le ou les profils ongoing associés au projet.
 * Peut exporter l'espace de noms ongoing du projet en docx ou owl.
 * Peut paramétrer la connexion à un thésaurus Opentheso (#1047).
@@ -60,12 +60,12 @@ https://redmine.larhra.fr/issues/909
 * Droit d'écriture dans l'espace de noms ongoing associé au projet.
 * Droit d'écriture dans le ou les profils associés au projet.
 * Peut voir les notes internes associées aux espaces de noms du projet (#1007).
-* Peut sélectionner l'espace de noms ongoing caché associé au projet dans son tableau de bord (#14).
+* Peut sélectionner l'espace de noms ongoing caché associé au projet dans son tableau de bord [#14](../../issues/14).
 * Peut exporter l'espace de noms ongoing du projet en docx ou owl.
 
 ## Observateur [Observer] [id 4]
 
 * Droit de lecture dans l'espace de noms ongoing caché associé au projet.
-* Peut sélectionner l'espace de noms ongoing caché associé au projet dans son tableau de bord (#14).
+* Peut sélectionner l'espace de noms ongoing caché associé au projet dans son tableau de bord [#14](../../issues/14).
 * Peut exporter l'espace de noms ongoing du projet en docx ou owl.
 * Peut voir les notes internes associées aux espaces de noms du projet (#1007).
