@@ -26,6 +26,8 @@ https://redmine.larhra.fr/issues/909
 * Peut ajouter/supprimer des droits de gestionnaire à un membre (#816).
 * Peut ajouter/supprimer des droits d'administrateur à un membre avec la restriction suivante : l'administrateur d'un sous-projet ne peut pas supprimer les droits d'administration à un administrateur du projet racine (#816).
 * Droit d'écriture dans l'espace de noms ongoing associé au projet.
+* Peut modifier les propriétés texte et labels d'un espace de noms publié.
+* Peut modifier les propriétés texte et labels d'un espace noms obsolète ([#86](../../issues/86)).
 * Peut supprimer une relation (hiérarchie, autres relations) de l'espace de noms ongoing associé au projet (#918).
 * Peut voir les notes internes associées aux espaces de noms du projet (#1007).
 * Peut valider/dévalider les entités de l'espace de noms ongoing associé au projet (#911).
@@ -47,6 +49,8 @@ https://redmine.larhra.fr/issues/909
 * Peut ajouter/supprimer des membres non gestionnaires (#816).
 * Ne peut pas donner de droits supplémentaires à un autre membre.
 * Droit d'écriture dans l'espace de noms ongoing associé au projet.
+* Peut modifier les propriétés texte et labels d'un espace de noms publié.
+* Peut modifier les propriétés texte et labels d'un espace noms obsolète ([#86](../../issues/86)).
 * Peut supprimer une relation (hiérarchie, autres relations) de l'espace de noms ongoing associé au projet (#918).
 * Peut voir les notes internes associées aux espaces de noms du projet (#1007).
 * Peut valider/dévalider les entités de l'espace de noms ongoing associé au projet (#911).
