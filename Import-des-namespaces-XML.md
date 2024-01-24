@@ -1,0 +1,1 @@
+Transférer https://redmine.larhra.fr/projects/symogih-cidoc-crm/wiki/Importation_procedure ici
