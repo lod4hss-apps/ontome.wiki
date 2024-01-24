@@ -1,4 +1,4 @@
-https://redmine.larhra.fr/issues/909
+Former documentation: https://redmine.larhra.fr/issues/909
 
 ## Anonyme
 
@@ -9,7 +9,8 @@ https://redmine.larhra.fr/issues/909
 * Peut sélectionner un projet actif et gérer l'affichage des espaces de noms (#804)
 * Peut créer un projet (#883)
 * Peut déposer des commentaires.
-* Peut exporter un espace de noms publié en docx ou owl.
+* Peut exporter un espace de noms publié en docx ou rdfs/owl.
+* Peut exporter un profil publié en rdfs/owl ou json.
 
 ## Administrateur d'un projet [Administrator] [id 1]
 
@@ -38,6 +39,7 @@ https://redmine.larhra.fr/issues/909
 * Peut changer le statut du ou des profils ongoing associés au projet (#893).
 * Peut créer un nouveau profil ongoing à partir d'un profil publié (#905).
 * Peut exporter l'espace de noms ongoing du projet en docx ou owl.
+* Peut exporter un profil ongoing en rdfs/owl ou json.
 * Peut paramétrer la connexion à un thésaurus Opentheso (#1047).
 
 ## Gestionnaire d'un projet (non créateur) [Manager] [id 2]
@@ -57,6 +59,7 @@ https://redmine.larhra.fr/issues/909
 * Peut sélectionner l'espace de noms ongoing caché associé au projet dans son tableau de bord [#14](../../issues/14).
 * Droit d'écriture dans le ou les profils ongoing associés au projet.
 * Peut exporter l'espace de noms ongoing du projet en docx ou owl.
+* Peut exporter un profil ongoing en rdfs/owl ou json.
 * Peut paramétrer la connexion à un thésaurus Opentheso (#1047).
 
 ## Membre d'un projet (non créateur, non gestionnaire) [Member] [id 3]
@@ -66,6 +69,7 @@ https://redmine.larhra.fr/issues/909
 * Peut voir les notes internes associées aux espaces de noms du projet (#1007).
 * Peut sélectionner l'espace de noms ongoing caché associé au projet dans son tableau de bord [#14](../../issues/14).
 * Peut exporter l'espace de noms ongoing du projet en docx ou owl.
+* Peut exporter un profil ongoing en rdfs/owl ou json.
 
 ## Observateur [Observer] [id 4]
 
