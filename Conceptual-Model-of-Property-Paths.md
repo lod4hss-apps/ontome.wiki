@@ -1,6 +1,10 @@
 
 ![conceptual_model_paths](https://github.com/geovistory/ontome/assets/22451515/4fa834f0-b62f-42b3-a978-609d1b2b172b)
 
+Le fichier Drawio
+[conceptual_model_paths.zip](https://github.com/geovistory/ontome/files/14052348/conceptual_model_paths.zip)
+
+
 
 # Classes with Relationhips
 
