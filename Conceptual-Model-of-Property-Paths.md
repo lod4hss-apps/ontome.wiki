@@ -1,4 +1,8 @@
 
+
+Drawio file (is here)
+
+
 # Classes with Relationhips
 
 Relationships will be associated to their domain class 
