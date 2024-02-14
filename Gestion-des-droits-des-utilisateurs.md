@@ -79,6 +79,8 @@ A les droits de l'observateur et :
 
 ## Gestionnaire d'un projet (non créateur) [Manager] [id 2]
 
+A les droits d'un membre d'un projet et :
+
 ### Projets
 
 * Peut ajouter/supprimer des membres non gestionnaires (#816).
@@ -100,7 +102,9 @@ A les droits de l'observateur et :
 
 ## Administrateur d'un projet [Administrator] [id 1]
 
-* Par défaut, l'administrateur d'un projet est son créateur.
+Par défaut, l'administrateur d'un projet est son créateur.
+
+A les droits d'un gestionnaire d'un projet et :
 
 ### Projets
 
