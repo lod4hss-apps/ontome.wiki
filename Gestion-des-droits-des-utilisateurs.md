@@ -57,14 +57,14 @@ A les droits de l'utilisateur enregistré et :
 
 ### Espaces de noms
 
-* Peut lire l'espace de noms ongoing caché associé au projet.
+* Peut lire l'espace de noms ongoing caché associé au projet ([#15](../../issues/15)).
 * Peut sélectionner l'espace de noms ongoing caché associé au projet dans son tableau de bord ([#14](../../issues/14)).
 * Peut exporter l'espace de noms ongoing caché du projet en docx ou owl.
 * Peut voir les notes internes associées aux espaces de noms du projet (#1007).
 
 ### Profils
 
-* Peut lire un profil caché associé au projet.
+* Peut lire un profil caché associé au projet ([#15](../../issues/15)).
 * Peut exporter les profils ongoing cachés du projet en rdfs/owl ou json.
 
 ### Domaines
@@ -104,7 +104,7 @@ A les droits d'un membre d'un projet et :
 * Peut modifier les propriétés texte et labels d'un espace de noms publié.
 * Peut modifier les propriétés texte et labels d'un espace noms obsolète ([#86](../../issues/86)).
 * Peut supprimer une relation (hiérarchie, autres relations) de l'espace de noms ongoing associé au projet (#918).
-* Peut valider/dévalider les entités de l'espace de noms ongoing associé au projet (#911).
+* Peut valider/dévalider les entités de l'espace de noms ongoing associé au projet ([#121](../../issues/121)).
 
 ### Profils
 
@@ -122,7 +122,7 @@ A les droits d'un gestionnaire d'un projet et :
 
 ### Projets
 
-* Peut créer un sous-projet (#914).
+* Peut créer un sous-projet ([#85](../../issues/85)).
 * Peut ajouter/supprimer des membres en leur accordant tous les statuts (#816).
 * Peut ajouter/supprimer des droits de gestionnaire à un membre (#816).
 * Peut ajouter/supprimer des droits d'administrateur à un membre avec la restriction suivante : l'administrateur d'un sous-projet ne peut pas supprimer les droits d'administration à un administrateur du projet racine (#816).
