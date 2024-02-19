@@ -22,6 +22,8 @@ Former documentation: https://redmine.larhra.fr/issues/909
 
 ### Domaines
 
+* Peut lire les domaines rendus visibles ([#144](../../issues/144)).
+
 ## Utilisateur enregistré
 
 A les droits de l'utilisateur anonyme et :
@@ -47,7 +49,7 @@ A les droits de l'utilisateur anonyme et :
 
 ### Domaines
 
-* Peut exporter un domaine en rdfs/owl ou json.
+* Peut exporter un domaine rendu visible par le projet en rdfs/owl ([#144](../../issues/144)).
 
 ## Observateur [Observer] [id 4]
 
@@ -56,7 +58,7 @@ A les droits de l'utilisateur enregistré et :
 ### Espaces de noms
 
 * Peut lire l'espace de noms ongoing caché associé au projet.
-* Peut sélectionner l'espace de noms ongoing caché associé au projet dans son tableau de bord [#14](../../issues/14).
+* Peut sélectionner l'espace de noms ongoing caché associé au projet dans son tableau de bord ([#14](../../issues/14)).
 * Peut exporter l'espace de noms ongoing caché du projet en docx ou owl.
 * Peut voir les notes internes associées aux espaces de noms du projet (#1007).
 
@@ -64,6 +66,10 @@ A les droits de l'utilisateur enregistré et :
 
 * Peut lire un profil caché associé au projet.
 * Peut exporter les profils ongoing cachés du projet en rdfs/owl ou json.
+
+### Domaines
+
+* Peut lire un domaine non rendu visible associé au projet ([#144](../../issues/144)).
 
 ## Membre d'un projet (non créateur, non gestionnaire) [Member] [id 3]
 
@@ -76,6 +82,10 @@ A les droits de l'observateur et :
 ### Profils
 
 * Peut écrire dans le ou les profils ongoing associés au projet.
+
+### Domaines
+
+* Peut écrire dans le ou les domaines associés au projet ([#144](../../issues/144)).
 
 ## Gestionnaire d'un projet (non créateur) [Manager] [id 2]
 
@@ -99,6 +109,10 @@ A les droits d'un membre d'un projet et :
 ### Profils
 
 * Peut créer un profil (#885).
+
+### Domaines
+
+* Peut créer un domaine ([#141](../../issues/141)).
 
 ## Administrateur d'un projet [Administrator] [id 1]
 
@@ -125,6 +139,12 @@ A les droits d'un gestionnaire d'un projet et :
 * Peut changer le statut du ou des profils ongoing associés au projet (#893).
 * Peut créer un nouveau profil ongoing à partir d'un profil publié (#905).
 * Peut autoriser la visibilité d'un profil ongoing (#975).
+
+### Domaines
+
+* Peut modifier le projet d'appartenance d'un domaine ([#144](../../issues/144)).
+* Peut associer un domaine à l'API du projet ([#143](../../issues/143)).
+* Peut autoriser la visibilité d'un domaine ([#144](../../issues/144)).
 
 ### Vocabulaires
 
