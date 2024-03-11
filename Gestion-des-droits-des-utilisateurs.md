@@ -64,16 +64,18 @@ A les droits de l'utilisateur enregistré et :
 * Peut lire l'espace de noms ongoing caché associé au projet ([#15](../../issues/15)).
 * Peut sélectionner l'espace de noms ongoing caché associé au projet dans son tableau de bord ([#14](../../issues/14)).
 * Peut exporter l'espace de noms ongoing caché du projet en docx ou owl.
-* Peut voir les notes internes associées aux espaces de noms du projet (#1007).
+* Peut lire les notes internes associées aux espaces de noms du projet (#1007).
 
 ### Profils
 
 * Peut lire un profil caché associé au projet ([#15](../../issues/15)).
 * Peut exporter les profils ongoing cachés du projet en rdfs/owl ou json.
+* Peut lire les notes internes associées aux profils du projet.
 
 ### Domaines
 
 * Peut lire un domaine ongoing non rendu visible associé au projet ([#144](../../issues/144)).
+* Peut lire les notes internes associées aux domaines du projet.
 
 ## Membre d'un projet (non créateur, non gestionnaire) [Member] [id 3]
 
