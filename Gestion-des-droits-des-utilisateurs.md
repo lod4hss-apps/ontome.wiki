@@ -1,6 +1,6 @@
-Documentation antérieure : https://redmine.larhra.fr/issues/909
+Documentation antérieure : https://redmine.larhra.fr/issues/909.
 
-Les numéros non cliquables renvoient vers une demande de Redmine : https://redmine.larhra.fr/projects/symogih-cidoc-crm/issues
+Les numéros non cliquables renvoient vers une demande ouverte dans Redmine : https://redmine.larhra.fr/projects/symogih-cidoc-crm/issues.
 
 ## Anonyme
 
