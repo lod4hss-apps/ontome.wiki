@@ -22,6 +22,7 @@ Former documentation: https://redmine.larhra.fr/issues/909
 
 ### Domaines
 
+* Peut lire les domaines publiés.
 * Peut lire les domaines rendus visibles ([#144](../../issues/144)).
 
 ## Utilisateur enregistré
@@ -49,7 +50,8 @@ A les droits de l'utilisateur anonyme et :
 
 ### Domaines
 
-* Peut exporter un domaine rendu visible par le projet en rdfs/owl ([#144](../../issues/144)).
+* Peut exporter un domaine publié en rdfs/owl ou json.
+* Peut exporter un domaine ongoing rendu visible par le projet ([#144](../../issues/144)).
 
 ## Observateur [Observer] [id 4]
 
@@ -69,7 +71,7 @@ A les droits de l'utilisateur enregistré et :
 
 ### Domaines
 
-* Peut lire un domaine non rendu visible associé au projet ([#144](../../issues/144)).
+* Peut lire un domaine ongoing non rendu visible associé au projet ([#144](../../issues/144)).
 
 ## Membre d'un projet (non créateur, non gestionnaire) [Member] [id 3]
 
@@ -85,7 +87,7 @@ A les droits de l'observateur et :
 
 ### Domaines
 
-* Peut écrire dans le ou les domaines associés au projet ([#144](../../issues/144)).
+* Peut écrire dans le ou les domaines ongoing associés au projet ([#144](../../issues/144)).
 
 ## Gestionnaire d'un projet (non créateur) [Manager] [id 2]
 
@@ -109,10 +111,14 @@ A les droits d'un membre d'un projet et :
 ### Profils
 
 * Peut créer un profil (#885).
+* Peut modifier les propriétés texte et labels d'un profil publié.
+* Peut modifier les propriétés texte et labels d'un profil obsolète ([#17](../../issues/17)).
 
 ### Domaines
 
 * Peut créer un domaine ([#141](../../issues/141)).
+* Peut modifier les propriétés texte et labels d'un domaine publié.
+* Peut modifier les propriétés texte et labels d'un domaine obsolète.
 
 ## Administrateur d'un projet [Administrator] [id 1]
 
@@ -142,9 +148,9 @@ A les droits d'un gestionnaire d'un projet et :
 
 ### Domaines
 
-* Peut modifier le projet d'appartenance d'un domaine ([#144](../../issues/144)).
+* Peut modifier le projet d'appartenance d'un domaine ([#159](../../issues/159)).
 * Peut associer un domaine à l'API du projet ([#143](../../issues/143)).
-* Peut autoriser la visibilité d'un domaine ([#144](../../issues/144)).
+* Peut autoriser la visibilité d'un domaine ongoing ([#144](../../issues/144)).
 
 ### Vocabulaires
 
