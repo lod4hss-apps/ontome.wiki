@@ -153,7 +153,10 @@ A les droits d'un gestionnaire d'un projet et :
 ### Domaines
 
 * Peut modifier le projet d'appartenance d'un domaine ([#159](../../issues/159)).
+* Peut forcer la connexion d'un domaine ongoing à l'API ([#144](../../issues/144)).
 * Peut associer un domaine à l'API du projet ([#143](../../issues/143)).
+* Peut changer le statut du ou des domaines ongoing associés au projet.
+* Peut créer un nouveau domaine ongoing à partir d'un domaine publié.
 * Peut autoriser la visibilité d'un domaine ongoing ([#144](../../issues/144)).
 
 ### Vocabulaires
