@@ -7,5 +7,11 @@
 
 ## Tutorials
 
-Jose E. Labra Gayo, Eric Prud’hommeaux, Iovka Boneva, Dimitris Kontokostas (2018) Validating RDF Data, Synthesis Lectures on the Semantic Web: Theory and Technology, Vol. 7, No. 1, 1-328, DOI: [10.2200/S00786ED1V01Y201707WBE016](https://doi.org/10.2200/S00786ED1V01Y201707WBE016), Morgan & Claypool
+* Jose E. Labra Gayo, Eric Prud’hommeaux, Iovka Boneva, Dimitris Kontokostas (2018) Validating RDF Data, Synthesis Lectures on the Semantic Web: Theory and Technology, Vol. 7, No. 1, 1-328, DOI: [10.2200/S00786ED1V01Y201707WBE016](https://doi.org/10.2200/S00786ED1V01Y201707WBE016), Morgan & Claypool
 -> [Chapter 5 SHACL](http://book.validatingrdf.com/bookHtml011.html)
+
+* [Introduction to SHACL](https://www.ida.liu.se/~robke04/SHACLTutorial/Introduction%20to%20SHACL.pdf)
+  *  https://www.ida.liu.se/~robke04/SHACLTutorial/
+
+* [Shacl Rules](https://shacl.dev/)
+  What's this website ? But some interesting examples: [Understanding the basics of SHACL constraints language](https://shacl.dev/article/Understanding_the_basics_of_SHACL_constraints_language.html); [Advanced SHACL Features You Need to Know](https://shacl.dev/article/advanced_SHACL_features_you_need_to_know.html)
