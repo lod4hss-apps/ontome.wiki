@@ -5,7 +5,10 @@
 * [https://www.w3.org/TR/shacl/](https://www.w3.org/TR/shacl/)
 
 
-## Tutorials
+## Tutorials / Introductions
+
+* Bob DuCharme, [Validating RDF data with SHACL](https://www.bobdc.com/blog/validating-rdf-data-with-shacl/)
+
 
 * Holger Knublauch, [Ontology Modeling with SHACL: Getting Started](https://www.linkedin.com/pulse/ontology-modeling-shacl-getting-started-holger-knublauch-iwlrf/)
 
@@ -20,6 +23,9 @@
 * [Shacl Rules](https://shacl.dev/) Strange website, but some interesting examples: [Understanding the basics of SHACL constraints language](https://shacl.dev/article/Understanding_the_basics_of_SHACL_constraints_language.html); [Advanced SHACL Features You Need to Know](https://shacl.dev/article/advanced_SHACL_features_you_need_to_know.html)
 
 
+
+<br/>
+
 ## SHACL Validators
 
 
@@ -32,6 +38,8 @@
 
 
 
+
+<br/>
 
 ## Videos
 
