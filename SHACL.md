@@ -16,3 +16,21 @@
 <br/>
 
 * [Shacl Rules](https://shacl.dev/) Strange website, but some interesting examples: [Understanding the basics of SHACL constraints language](https://shacl.dev/article/Understanding_the_basics_of_SHACL_constraints_language.html); [Advanced SHACL Features You Need to Know](https://shacl.dev/article/advanced_SHACL_features_you_need_to_know.html)
+
+
+## SHACL Validators
+
+
+* [SHACL schape Validator](https://www.itb.ec.europa.eu/shacl/shacl/upload)
+  * [SHACL Validator REST API](https://www.itb.ec.europa.eu/shacl/swagger-ui/index.html)
+
+<br/>
+
+* [SPARNA SHACL Play Validator](https://shacl-play.sparna.fr/play/validate)
+
+
+
+
+## Videos
+
+* [The Many Shapes of SHACL with Holger Knublauch](https://www.youtube.com/watch?v=ccs-KhnWR1U)
