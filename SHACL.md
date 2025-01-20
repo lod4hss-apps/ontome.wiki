@@ -7,6 +7,8 @@
 
 ## Tutorials
 
+* Holger Knublauch, [Ontology Modeling with SHACL: Getting Started](https://www.linkedin.com/pulse/ontology-modeling-shacl-getting-started-holger-knublauch-iwlrf/)
+
 * Jose E. Labra Gayo, Eric Prud’hommeaux, Iovka Boneva, Dimitris Kontokostas (2018) Validating RDF Data, Synthesis Lectures on the Semantic Web: Theory and Technology, Vol. 7, No. 1, 1-328, DOI: [10.2200/S00786ED1V01Y201707WBE016](https://doi.org/10.2200/S00786ED1V01Y201707WBE016), Morgan & Claypool
 -> [Chapter 5 SHACL](http://book.validatingrdf.com/bookHtml011.html)
 
