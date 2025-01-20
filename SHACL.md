@@ -13,5 +13,6 @@
 * [Introduction to SHACL](https://www.ida.liu.se/~robke04/SHACLTutorial/Introduction%20to%20SHACL.pdf)
   *  https://www.ida.liu.se/~robke04/SHACLTutorial/
 
-* [Shacl Rules](https://shacl.dev/)
-  What's this website ? But some interesting examples: [Understanding the basics of SHACL constraints language](https://shacl.dev/article/Understanding_the_basics_of_SHACL_constraints_language.html); [Advanced SHACL Features You Need to Know](https://shacl.dev/article/advanced_SHACL_features_you_need_to_know.html)
+<br/>
+
+* [Shacl Rules](https://shacl.dev/) Strange website, but some interesting examples: [Understanding the basics of SHACL constraints language](https://shacl.dev/article/Understanding_the_basics_of_SHACL_constraints_language.html); [Advanced SHACL Features You Need to Know](https://shacl.dev/article/advanced_SHACL_features_you_need_to_know.html)
