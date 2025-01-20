@@ -36,10 +36,22 @@
 
 * [SPARNA SHACL Play Validator](https://shacl-play.sparna.fr/play/validate)
 
+<br/>
 
+* RDFLib — pySHACL
+
+[pySHACL](https://github.com/RDFLib/pySHACL) A Python validator for SHACL.
 
 
 <br/>
+
+
+* Zazuko SHACL Playground
+
+
+[SHACL Playground](https://shacl.org/playground/)
+
+
 
 ## Videos
 
