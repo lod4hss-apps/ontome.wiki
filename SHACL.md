@@ -43,7 +43,6 @@
 [pySHACL](https://github.com/RDFLib/pySHACL) A Python validator for SHACL.
 
 
-[shacl-playground](https://github.com/zazuko/shacl-playground)
 
 <br/>
 
@@ -51,8 +50,11 @@
 * Zazuko SHACL Playground
 
 
-[SHACL Playground](https://shacl.org/playground/)
+ * [SHACL Playground](https://shacl.org/playground/)
+ * [shacl-playground](https://github.com/zazuko/shacl-playground) 
 
+
+<br/>
 
 
 ## Videos
