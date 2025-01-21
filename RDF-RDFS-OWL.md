@@ -46,6 +46,7 @@ These standards can be used to express metadata, i.e. information about informat
 
 * Time Ontology in OWL: [https://www.w3.org/TR/owl-time/](https://www.w3.org/TR/owl-time/)
 * PROV-O: The PROV Ontology: [PROV-O: The PROV Ontology](http://www.w3.org/TR/prov-o/)
+* Web Annotation Vocabulary: [https://www.w3.org/TR/annotation-vocab/](https://www.w3.org/TR/annotation-vocab/)
 
 <br/>
 
