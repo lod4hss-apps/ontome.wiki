@@ -8,5 +8,5 @@ Welcome to the ontome wiki!
 
 ### General documentation
 
-* 
+* [RDF RDFS OWL](https://github.com/geovistory/ontome/wiki/RDF-RDFS-OWL)
 * [SHACL](https://github.com/geovistory/ontome/wiki/SHACL)
