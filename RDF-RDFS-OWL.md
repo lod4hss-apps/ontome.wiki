@@ -6,10 +6,18 @@
 * RDF 1.1 Concepts and Abstract Syntax : [http://www.w3.org/TR/rdf11-concepts/](https://www.w3.org/TR/rdf11-concepts/)
 * RDFa 1.1 Primer (add RDF to web pages) : [http://www.w3.org/TR/rdfa-primer/](https://www.w3.org/TR/rdfa-primer/)
 
-* RDF-star and SPARQL-star: [https://w3c.github.io/rdf-star/cg-spec](https://w3c.github.io/rdf-star/cg-spec)
+<br/>
+
+* RDF-star and SPARQL-star: [https://w3c.github.io/rdf-star/cg-spec](https://w3c.github.io/rdf-star/cg-spec)
+
+
+<br/>
 
 * RDF Schema 1.1 (2014): [http://www.w3.org/TR/rdf11-schema/](https://www.w3.org/TR/rdf11-schema/)
 * OWL Web Ontology Language Reference: [http://www.w3.org/TR/owl-ref/](https://www.w3.org/TR/owl-ref/)
+
+
+<br/>
 
 * SPARQL 1.1 Query Language: [http://www.w3.org/TR/sparql11-query/](https://www.w3.org/TR/sparql11-query/)
 * SPARQL 1.1 Update: [http://www.w3.org/TR/sparql11-update/](https://www.w3.org/TR/sparql11-update/)
@@ -22,6 +30,8 @@ Comprises RDF-star, i.e. reified triples
 * RDF 1.2 Concepts and Abstract Syntax: [https://www.w3.org/TR/rdf12-concepts/](https://www.w3.org/TR/rdf12-concepts/)
 * RDF 1.2 Turtle: [https://www.w3.org/TR/rdf12-turtle/](https://www.w3.org/TR/rdf12-turtle/)
 * RDF 1.2 N-Quads: [https://www.w3.org/TR/rdf12-n-quads/](https://www.w3.org/TR/rdf12-n-quads/)
+
+<br/>
 
 * SPARQL 1.2 Query Language: [https://www.w3.org/TR/sparql12-query/](https://www.w3.org/TR/sparql12-query/)
 * RDF 1.2 Schema: [https://www.w3.org/TR/rdf12-schema/](https://www.w3.org/TR/rdf12-schema/)
