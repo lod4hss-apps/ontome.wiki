@@ -56,10 +56,14 @@ These standards can be used to express metadata, i.e. information about informat
 ## Useful literature
 
 * The basics, notably the foundation of reasoning in logic:
+
 Hitzler Pascal, Krötzsch Markus et Rudolph Sebastian, Foundations of semantic web technologies, Boca Raton, CRC Press, 2010.
 * Very useful practical introduction to the different aspects of the technology:
+
 Hendler James A., Gandon Fabien, Allemang Dean et al., Semantic web for the working ontologist: effective modeling for linked data, RDFS, and OWL, Third edition, New York, Association for Computing Machinery, 2020.
-* The classic introduction to SPARQL: DuCharme Bob, Learning SPARQL: querying and updating with SPARQL 1.1, 1 vol., Beijing, pays multiples, O’Reilly, 2011.
+* The classic introduction to SPARQL: 
+
+DuCharme Bob, Learning SPARQL: querying and updating with SPARQL 1.1, 1 vol., Beijing, pays multiples, O’Reilly, 2011.
   * And the author's blog: [Bob DuCharme's weblog](https://www.bobdc.com/)
 
 
