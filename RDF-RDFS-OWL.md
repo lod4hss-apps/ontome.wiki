@@ -38,6 +38,16 @@ Comprises RDF-star, i.e. reified triples
 
 
 
+<br/>
+
+## Useful ontologies
+
+These standards can be used to express metadata, i.e. information about information production, origin, quality, etc.
+
+* Time Ontology in OWL: [https://www.w3.org/TR/owl-time/](https://www.w3.org/TR/owl-time/)
+* PROV-O: The PROV Ontology: [PROV-O: The PROV Ontology](PROV-O: The PROV Ontology)
+
+<br/>
 
 <br/>
 
