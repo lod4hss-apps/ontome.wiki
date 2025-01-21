@@ -20,11 +20,16 @@
 Comprises RDF-star, i.e. reified triples
 
 * RDF 1.2 Concepts and Abstract Syntax: [https://www.w3.org/TR/rdf12-concepts/](https://www.w3.org/TR/rdf12-concepts/)
+* RDF 1.2 Turtle: [https://www.w3.org/TR/rdf12-turtle/](https://www.w3.org/TR/rdf12-turtle/)
+* RDF 1.2 N-Quads: [https://www.w3.org/TR/rdf12-n-quads/](https://www.w3.org/TR/rdf12-n-quads/)
+
+* SPARQL 1.2 Query Language: [https://www.w3.org/TR/sparql12-query/](https://www.w3.org/TR/sparql12-query/)
+* RDF 1.2 Schema: [https://www.w3.org/TR/rdf12-schema/](https://www.w3.org/TR/rdf12-schema/)
 
 
 
 
-
+<br/>
 
 
 ## Useful literature
