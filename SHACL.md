@@ -7,7 +7,9 @@
 
 ## Tutorials / Introductions
 
-* Bob DuCharme, [Validating RDF data with SHACL](https://www.bobdc.com/blog/validating-rdf-data-with-shacl/)
+* Bob DuCharme
+  * [Validating RDF data with SHACL](https://www.bobdc.com/blog/validating-rdf-data-with-shacl/)
+  * [Converting RDFS schemas to SHACL constraints](https://www.bobdc.com/blog/rdfs2shacl/)
 
 
 * Holger Knublauch, [Ontology Modeling with SHACL: Getting Started](https://www.linkedin.com/pulse/ontology-modeling-shacl-getting-started-holger-knublauch-iwlrf/)
