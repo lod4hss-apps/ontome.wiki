@@ -371,7 +371,7 @@ Structure XML pour l'import d'un namespace avec namespaces références. Ces esp
     <publishedAt></publishedAt>
     <contributors></contributors>
     <referenceNamespace></referenceNamespace>
-    <description lang=""> obligatoire et unique par langue (donc balise qui peut être répétée)
+    <description lang=""> 
     <classes>
         <class>
             <identifierInNamespace></identifierInNamespace>
