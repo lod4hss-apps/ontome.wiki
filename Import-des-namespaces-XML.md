@@ -1,4 +1,6 @@
-Fichier XML Schema Definition (pour vérifier la validité du fichier XML d'import (dont les 2 modèles se trouvent plus bas sur cette page))
+# XML Schema Definition (XSD)
+pour vérifier la validité du fichier XML d'import 
+Les structures XML pour importer se trouvent un peu plus bas sur cette page
 
 ```xml
 <xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
