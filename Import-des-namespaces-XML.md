@@ -361,7 +361,7 @@ Structure XML pour l'import d'un namespace sans namespaces références.
             <bibliographicalNote lang=""> non obligatoire, peut être repetée
 -->
 ```
-# Import avec NS références
+# Import avec des espaces de noms de référence
 Structure XML pour l'import d'un namespace avec namespaces références. Ces espaces de noms de références doivent déjà être présents sur OntoME
 ```xml
 <namespace>
