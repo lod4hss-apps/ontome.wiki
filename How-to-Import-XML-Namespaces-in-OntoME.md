@@ -191,4 +191,4 @@ When `referenceNamespace="ID_ontome_namespace"` is specified to the following ta
 # 4. XML Schema Definition (XSD)
 
 The XSD is used to validate the structure of the XML file before importing it into OntoME. It ensures that all required elements and attributes are correctly defined, helping to prevent errors during the import process.
-The schema file can be downloaded [here](#) **TODO LIEN A AJOUTER**
+The schema file can be downloaded [here](https://ontome.net/documents/schemaImportXmlwithReferences.xml)
