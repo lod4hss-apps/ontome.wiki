@@ -1,14 +1,9 @@
 _This page explains how to import namespaces into OntoME from an XML file_
 
-Summary
-1. [Prerequisites & Access rights](#1-prerequisites--access-rights)
-2. [Basic XML structure](#2-basic-xml-structure)
-3. [Advanced XML Structure](#3-advanced-xml-structure)
-4. [XML Schema Definition (XSD)](#4-xml-schema-definition-xsd)
-
 # 1. Prerequisites & Access rights
 - Before importing a namespace from an XML file in OntoME, make sure the project already has a root namespace created.
 - Only users with project administrator privileges can perform namespace imports, ensuring proper management and integration of ontology elements within the project. [December 2025: This feature is currently available to a limited number of users.]
+- When a namespace is imported through an XML file, it is automatically considered published in OntoME and cannot be modified afterward.
 
 # 2. Basic XML structure
 This section shows the XML structure required for a simple namespace import, without any dependencies on other namespaces.
