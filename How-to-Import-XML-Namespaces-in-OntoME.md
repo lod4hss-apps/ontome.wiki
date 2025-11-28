@@ -177,9 +177,8 @@ The following explanation adds extra tags and behaviors specific to advanced imp
 - `<referenceNamespace>` – Optional, can be repeated. Indicates the OntoME ID of an existing reference namespace.  
 
 **Behavior:**  
-When `<referenceNamespace>` is specified, the entity (class or property) will be taken from the referenced namespace. If not specified, the entity will belong to the namespace being imported.  
+When `referenceNamespace="ID_ontome_namespace"` is specified to the following tags, the entity (class or property) will be taken from the referenced namespace. If not specified, the entity will belong to the namespace being imported:
 
-  This applies to the following tags, the attribute must be used as `referenceNamespace=""` with the OntoME ID inside the quotes:  
   * `<subClassOf>`  
   * `<parentClassOf>`  
   * `<equivalentClass>`  
